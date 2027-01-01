@@ -186,7 +186,9 @@
       "podólogo/a",
       "pediatra",
       "psiquiatra",
-      "cirujano/a"
+      "cirujano/a",
+      "metge/metgessa",
+      "infermer/a"
     ]
   },
   {
@@ -212,7 +214,9 @@
       "profesor/a de instituto",
       "profesor/a de primaria",
       "educador/a infantil",
-      "investigador/a de universidad"
+      "investigador/a de universidad",
+      "mestre/a",
+      "professor/a"
     ]
   },
   {
@@ -319,7 +323,10 @@
       "director/a de arte",
       "ilustrador/a",
       "diseñador/a web",
-      "diseñador/a ux"
+      "diseñador/a ux",
+      "concept artist",
+      "dissenyador/a",
+      "il·lustrador/a"
     ]
   },
   {
@@ -342,7 +349,8 @@
       "notario/a",
       "fiscal",
       "procurador/a",
-      "jurista"
+      "jurista",
+      "advocat/advocada"
     ]
   },
   {
@@ -386,7 +394,9 @@
       "redactor/a publicitario/a",
       "creativo/a publicitario/a",
       "asesor/a",
-      "jefe/a de prensa"
+      "jefe/a de prensa",
+      "rrhh",
+      "recursos humanos"
     ]
   },
   {
@@ -513,7 +523,9 @@
       "titiritero/a",
       "subtitulador/a",
       "realizador/a",
-      "comisario/a de exposiciones"
+      "comisario/a de exposiciones",
+      "ballarí/ballarina",
+      "traductor/a literario/a"
     ]
   },
   {
@@ -670,7 +682,8 @@
       "mánager",
       "representante artístico/a",
       "agente comercial",
-      "gestor/a cultural"
+      "gestor/a cultural",
+      "productor/a cultural"
     ]
   },
   {
@@ -747,7 +760,8 @@
       "figurinista",
       "técnico/a de luces",
       "montador/a de exposiciones",
-      "fotoperiodista"
+      "fotoperiodista",
+      "vestuarista"
     ]
   },
   {
@@ -923,7 +937,9 @@
       "sommelier",
       "jefe/a de sala",
       "repostero/a",
-      "pastelero/a"
+      "pastelero/a",
+      "cambrer/a",
+      "cuiner/a"
     ]
   },
   {
@@ -960,7 +976,8 @@
       "dueño/a de una tienda",
       "autónomo/a con tienda",
       "librero/a",
-      "florista"
+      "florista",
+      "botiguer/a"
     ]
   },
   {
@@ -1089,7 +1106,8 @@
       "maquillador/a",
       "tarotista",
       "estilista",
-      "bedel"
+      "bedel",
+      "perruquer/a"
     ]
   },
   {
@@ -1139,7 +1157,8 @@
       "viticultor/a",
       "campesino/a",
       "payés/payesa",
-      "horticultor/a"
+      "horticultor/a",
+      "pagès/pagesa"
     ]
   },
   {
@@ -1220,7 +1239,8 @@
       "paleta",
       "encofrador/a",
       "cantero/a",
-      "mantenimiento de edificios"
+      "mantenimiento de edificios",
+      "fuster/a"
     ]
   },
   {
