@@ -1,0 +1,1694 @@
+[
+  {
+    "code": "00",
+    "series": "EPA400393",
+    "slug": "militares",
+    "title": "las fuerzas armadas",
+    "official": "Ocupaciones militares",
+    "includes": [
+      "Oficiales de las fuerzas armadas",
+      "Suboficiales de las fuerzas armadas",
+      "Tropa y marinería de las fuerzas armadas"
+    ],
+    "words": [
+      "militar",
+      "soldado/a",
+      "marinero/a militar",
+      "sargento/a",
+      "teniente",
+      "capitán/capitana del ejército"
+    ]
+  },
+  {
+    "code": "11",
+    "series": "EPA400761",
+    "slug": "alta-direccion",
+    "title": "alta dirección y política",
+    "official": "Miembros del poder ejecutivo y de los cuerpos legislativos; directivos de la Administración Pública y organizaciones de interés social; directores ejecutivos",
+    "includes": [
+      "Miembros del poder ejecutivo (nacional, autonómico y local) y del poder legislativo",
+      "Personal directivo de la Administración Pública",
+      "Directores de organizaciones de interés social",
+      "Directores generales y presidentes ejecutivos"
+    ],
+    "words": [
+      "político/a",
+      "alcalde/alcaldesa",
+      "concejal/a",
+      "diputado/a",
+      "ministro/a",
+      "director/a general",
+      "ceo",
+      "presidente/a",
+      "director/a de una ong",
+      "director/a de una fundación",
+      "empresario/a"
+    ]
+  },
+  {
+    "code": "12",
+    "series": "EPA400763",
+    "slug": "direccion-de-departamentos",
+    "title": "dirección de departamentos",
+    "official": "Directores de departamentos administrativos y comerciales",
+    "includes": [
+      "Directores financieros",
+      "Directores de recursos humanos",
+      "Directores de políticas y planificación y de otros departamentos administrativos no clasificados bajo otros epígrafes",
+      "Directores comerciales y de ventas",
+      "Directores de publicidad y relaciones públicas",
+      "Directores de investigación y desarrollo"
+    ],
+    "words": [
+      "director/a financiero/a",
+      "director/a de recursos humanos",
+      "director/a comercial",
+      "director/a de marketing",
+      "jefe/a de ventas",
+      "director/a de comunicación"
+    ]
+  },
+  {
+    "code": "13",
+    "series": "EPA400765",
+    "slug": "direccion-de-operaciones",
+    "title": "dirección de operaciones",
+    "official": "Directores de producción y operaciones",
+    "includes": [
+      "Directores de producción de explotaciones agropecuarias y forestales",
+      "Directores de producción de explotaciones pesqueras y acuícolas",
+      "Directores de industrias manufactureras",
+      "Directores de explotaciones mineras",
+      "Directores de empresas de abastecimiento, transporte, distribución y afines",
+      "Directores de empresas de construcción",
+      "Directores de servicios de tecnologías de la información y las comunicaciones (TIC)",
+      "Directores de servicios sociales para niños",
+      "Directores-gerentes de centros sanitarios",
+      "Directores de servicios sociales para personas mayores",
+      "Directores de otros servicios sociales",
+      "Directores de servicios de educación",
+      "Directores de sucursales de bancos, de servicios financieros y de seguros",
+      "Directores de otras empresas de servicios profesionales no clasificados bajo otros epígrafes"
+    ],
+    "words": [
+      "director/a de producción",
+      "director/a de operaciones",
+      "director/a de colegio",
+      "director/a de fábrica",
+      "director/a de informática",
+      "cto",
+      "director/a de banco",
+      "director/a de residencia",
+      "galerista",
+      "comisario/a de policía",
+      "director/a de museo"
+    ]
+  },
+  {
+    "code": "14",
+    "series": "EPA400767",
+    "slug": "direccion-de-hosteleria-y-comercio",
+    "title": "dirección de hoteles, bares y comercios",
+    "official": "Directores y gerentes de empresas de alojamiento, restauración y comercio",
+    "includes": [
+      "Directores y gerentes de hoteles",
+      "Directores y gerentes de otras empresas de servicios de alojamiento",
+      "Directores y gerentes de restaurantes",
+      "Directores y gerentes de bares, cafeterías y similares",
+      "Directores y gerentes de empresas de catering y otras empresas de restauración",
+      "Directores y gerentes de empresas de comercio al por mayor",
+      "Directores y gerentes de empresas de comercio al por menor"
+    ],
+    "words": [
+      "director/a de hotel",
+      "gerente de restaurante",
+      "encargado/a de bar",
+      "gerente de tienda",
+      "gerente"
+    ]
+  },
+  {
+    "code": "15",
+    "series": "EPA400769",
+    "slug": "direccion-de-ocio-y-otros",
+    "title": "dirección de ocio, deporte y otros servicios",
+    "official": "Directores y gerentes de otras empresas de servicios no clasificados bajo otros epígrafes",
+    "includes": [
+      "Directores y gerentes de empresas de actividades recreativas, culturales y deportivas",
+      "Directores y gerentes de empresas de gestión de residuos y de otras empresas de servicios no clasificados bajo otros epígrafes"
+    ],
+    "words": [
+      "director/a de gimnasio",
+      "director/a de centro cultural",
+      "gerente de teatro",
+      "director/a de festival"
+    ]
+  },
+  {
+    "code": "21",
+    "series": "EPA400775",
+    "slug": "salud",
+    "title": "medicina, enfermería y farmacia",
+    "official": "Profesionales de la salud",
+    "includes": [
+      "Médicos de familia",
+      "Otros médicos especialistas",
+      "Enfermeros no especializados",
+      "Enfermeros especializados (excepto matronos)",
+      "Matronos",
+      "Veterinarios",
+      "Farmacéuticos",
+      "Odontólogos y estomatólogos",
+      "Fisioterapeutas",
+      "Dietistas y nutricionistas",
+      "Logopedas",
+      "Ópticos-optometristas",
+      "Terapeutas ocupacionales",
+      "Podólogos",
+      "Profesionales de la salud y la higiene laboral y ambiental",
+      "Profesionales de la salud no clasificados bajo otros epígrafes"
+    ],
+    "words": [
+      "médico/a",
+      "doctor/a",
+      "enfermero/a",
+      "farmacéutico/a",
+      "fisioterapeuta",
+      "fisio",
+      "dentista",
+      "odontólogo/a",
+      "veterinario/a",
+      "matrona",
+      "logopeda",
+      "nutricionista",
+      "óptico/a",
+      "terapeuta ocupacional",
+      "podólogo/a",
+      "pediatra",
+      "psiquiatra",
+      "cirujano/a"
+    ]
+  },
+  {
+    "code": "22",
+    "series": "EPA400777",
+    "slug": "ensenanza",
+    "title": "enseñanza",
+    "official": "Profesionales de la enseñanza infantil, primaria, secundaria y postsecundaria",
+    "includes": [
+      "Profesores de universidades y otra enseñanza superior (excepto formación profesional)",
+      "Profesores de formación profesional (materias específicas)",
+      "Profesores de enseñanza secundaria (excepto materias específicas de formación profesional)",
+      "Profesores de enseñanza primaria",
+      "Maestros de educación infantil",
+      "Técnicos en educación infantil"
+    ],
+    "words": [
+      "profesor/a",
+      "maestro/a",
+      "docente",
+      "profe",
+      "profesor/a de universidad",
+      "profesor/a de instituto",
+      "profesor/a de primaria",
+      "educador/a infantil",
+      "investigador/a de universidad"
+    ]
+  },
+  {
+    "code": "23",
+    "series": "EPA400779",
+    "slug": "otra-ensenanza",
+    "title": "clases particulares, de idiomas y de arte",
+    "official": "Otros profesionales de la enseñanza",
+    "includes": [
+      "Profesores de educación especial",
+      "Técnicos educadores de educación especial",
+      "Especialistas en métodos didácticos y pedagógicos",
+      "Profesores de enseñanza no reglada de idiomas",
+      "Profesores de enseñanza no reglada de música y danza",
+      "Profesores de enseñanza no reglada de artes",
+      "Instructores en tecnologías de la información en enseñanza no reglada",
+      "Profesionales de la educación ambiental",
+      "Profesores y profesionales de la enseñanza no clasificados bajo otros epígrafes"
+    ],
+    "words": [
+      "profesor/a de música",
+      "profesor/a de idiomas",
+      "profesor/a de inglés",
+      "profesor/a de danza",
+      "profesor/a de arte",
+      "profesor/a particular",
+      "pedagogo/a",
+      "profesor/a de educación especial",
+      "profesor/a de yoga",
+      "tallerista",
+      "profesor/a de baile"
+    ]
+  },
+  {
+    "code": "24",
+    "series": "EPA400783",
+    "slug": "ciencia-ingenieria-arquitectura-y-diseno",
+    "title": "ciencia, ingeniería, arquitectura y diseño",
+    "official": "Profesionales de las ciencias físicas, químicas, matemáticas y de las ingenierías",
+    "includes": [
+      "Físicos y astrónomos",
+      "Meteorólogos",
+      "Químicos",
+      "Geólogos y geofísicos",
+      "Matemáticos y actuarios",
+      "Estadísticos",
+      "Biólogos, botánicos, zoólogos y afines",
+      "Ingenieros agrónomos",
+      "Ingenieros de montes",
+      "Ingenieros técnicos agrícolas",
+      "Ingenieros técnicos forestales y del medio natural",
+      "Profesionales de la protección ambiental",
+      "Enólogos",
+      "Ingenieros industriales y de producción",
+      "Ingenieros en construcción y obra civil",
+      "Ingenieros mecánicos",
+      "Ingenieros aeronáuticos",
+      "Ingenieros químicos",
+      "Ingenieros de minas, metalúrgicos y afines",
+      "Ingenieros ambientales",
+      "Ingenieros no clasificados bajo otros epígrafes",
+      "Ingenieros en electricidad",
+      "Ingenieros electrónicos",
+      "Ingenieros en telecomunicaciones",
+      "Arquitectos (excepto arquitectos paisajistas y urbanistas)",
+      "Arquitectos paisajistas",
+      "Urbanistas e ingenieros de tráfico",
+      "Ingenieros geógrafos y cartógrafos",
+      "Ingenieros técnicos industriales y de producción",
+      "Ingenieros técnicos de obras públicas",
+      "Ingenieros técnicos mecánicos",
+      "Ingenieros técnicos aeronáuticos",
+      "Ingenieros técnicos químicos",
+      "Ingenieros técnicos de minas, metalúrgicos y afines",
+      "Ingenieros técnicos no clasificados bajo otros epígrafes",
+      "Ingenieros técnicos en electricidad",
+      "Ingenieros técnicos en electrónica",
+      "Ingenieros técnicos en telecomunicaciones",
+      "Arquitectos técnicos y técnicos urbanistas",
+      "Diseñadores de productos y de prendas",
+      "Ingenieros técnicos en topografía",
+      "Diseñadores gráficos y multimedia"
+    ],
+    "words": [
+      "ingeniero/a",
+      "arquitecto/a",
+      "diseñador/a gráfico/a",
+      "diseñador/a",
+      "diseñador/a de moda",
+      "diseñador/a de producto",
+      "biólogo/a",
+      "químico/a",
+      "físico/a",
+      "matemático/a",
+      "geólogo/a",
+      "aparejador/a",
+      "científico/a",
+      "paisajista",
+      "urbanista",
+      "enólogo/a",
+      "estadístico/a",
+      "grafista",
+      "animador/a 3d",
+      "director/a de arte",
+      "ilustrador/a",
+      "diseñador/a web",
+      "diseñador/a ux"
+    ]
+  },
+  {
+    "code": "25",
+    "series": "EPA400785",
+    "slug": "derecho",
+    "title": "derecho",
+    "official": "Profesionales en derecho",
+    "includes": [
+      "Abogados",
+      "Fiscales",
+      "Jueces y magistrados",
+      "Notarios y registradores",
+      "Procuradores",
+      "Profesionales del derecho no clasificados bajo otros epígrafes"
+    ],
+    "words": [
+      "abogado/a",
+      "juez/jueza",
+      "notario/a",
+      "fiscal",
+      "procurador/a",
+      "jurista"
+    ]
+  },
+  {
+    "code": "26",
+    "series": "EPA400787",
+    "slug": "empresa-finanzas-y-publicidad",
+    "title": "gestión de empresas, finanzas y publicidad",
+    "official": "Especialistas en organización de la Administración Pública y de las empresas y en la comercialización",
+    "includes": [
+      "Especialistas en contabilidad",
+      "Asesores financieros y en inversiones",
+      "Analistas financieros",
+      "Analistas de gestión y organización",
+      "Especialistas en administración de política de empresas",
+      "Especialistas de la Administración Pública",
+      "Especialistas en políticas y servicios de personal y afines",
+      "Especialistas en formación de personal",
+      "Técnicos de empresas y actividades turísticas",
+      "Profesionales de ventas técnicas y médicas (excepto las TIC)",
+      "Profesionales de la publicidad y la comercialización",
+      "Profesionales de relaciones públicas",
+      "Profesionales de la venta de tecnologías de la información y las comunicaciones"
+    ],
+    "words": [
+      "contable titulado/a",
+      "economista de empresa",
+      "auditor/a",
+      "analista financiero/a",
+      "asesor/a fiscal",
+      "asesor/a financiero/a",
+      "consultor/a",
+      "publicista",
+      "marketing",
+      "community manager",
+      "técnico/a de recursos humanos",
+      "relaciones públicas",
+      "product manager",
+      "project manager",
+      "social media manager",
+      "copywriter",
+      "redactor/a publicitario/a",
+      "creativo/a publicitario/a",
+      "asesor/a",
+      "jefe/a de prensa"
+    ]
+  },
+  {
+    "code": "27",
+    "series": "EPA400789",
+    "slug": "software-y-sistemas",
+    "title": "software y sistemas",
+    "official": "Profesionales de las tecnologías de la información",
+    "includes": [
+      "Analistas de sistemas",
+      "Analistas y diseñadores de software",
+      "Analistas, programadores y diseñadores Web y multimedia",
+      "Analistas y diseñadores de software y multimedia no clasificados bajo otros epígrafes",
+      "Diseñadores y administradores de bases de datos",
+      "Administradores de sistemas y redes",
+      "Analistas de redes informáticas",
+      "Especialistas en bases de datos y en redes informáticas no clasificados bajo otros epígrafes"
+    ],
+    "words": [
+      "desarrollador/a",
+      "desarrollador/a web",
+      "programador/a web",
+      "ingeniero/a de software",
+      "ingeniero/a informático/a",
+      "analista de sistemas",
+      "administrador/a de sistemas",
+      "científico/a de datos",
+      "data scientist",
+      "desarrollador/a de videojuegos",
+      "ciberseguridad",
+      "frontend",
+      "backend",
+      "informático/a"
+    ]
+  },
+  {
+    "code": "28",
+    "series": "EPA400791",
+    "slug": "ciencias-sociales",
+    "title": "psicología, trabajo social y ciencias sociales",
+    "official": "Profesionales en ciencias sociales",
+    "includes": [
+      "Economistas",
+      "Sociólogos, geógrafos, antropólogos, arqueólogos y afines",
+      "Filósofos, historiadores y profesionales en ciencias políticas",
+      "Psicólogos",
+      "Profesionales del trabajo y la educación social",
+      "Agentes de igualdad de oportunidades entre mujeres y hombres",
+      "Sacerdotes de las distintas religiones"
+    ],
+    "words": [
+      "psicólogo/a",
+      "trabajador/a social",
+      "educador/a social",
+      "economista",
+      "sociólogo/a",
+      "antropólogo/a",
+      "historiador/a",
+      "arqueólogo/a",
+      "filósofo/a",
+      "cura",
+      "geógrafo/a",
+      "politólogo/a"
+    ]
+  },
+  {
+    "code": "29",
+    "series": "EPA400793",
+    "slug": "cultura",
+    "title": "cultura y espectáculo",
+    "official": "Profesionales de la cultura y el espectáculo",
+    "includes": [
+      "Archivistas y conservadores de museos",
+      "Bibliotecarios, documentalistas y afines",
+      "Escritores",
+      "Periodistas",
+      "Filólogos, intérpretes y traductores",
+      "Artistas de artes plásticas y visuales",
+      "Compositores, músicos y cantantes",
+      "Coreógrafos y bailarines",
+      "Directores de cine, de teatro y afines",
+      "Actores",
+      "Locutores de radio, televisión y otros presentadores",
+      "Profesionales de espectáculos taurinos",
+      "Artistas creativos e interpretativos no clasificados bajo otros epígrafes"
+    ],
+    "words": [
+      "artista",
+      "escritor/a",
+      "periodista",
+      "músico/a",
+      "actor/actriz",
+      "traductor/a",
+      "intérprete",
+      "bibliotecario/a",
+      "pintor/a artístico/a",
+      "escultor/a",
+      "bailarín/bailarina",
+      "coreógrafo/a",
+      "director/a de cine",
+      "cineasta",
+      "guionista",
+      "poeta",
+      "cantante",
+      "compositor/a",
+      "locutor/a",
+      "dramaturgo/a",
+      "torero/a",
+      "performer",
+      "dj",
+      "archivista",
+      "conservador/a de museo",
+      "editor/a",
+      "corrector/a de estilo",
+      "cómico/a",
+      "actor/actriz de doblaje",
+      "doblador/a",
+      "editor/a de libros",
+      "novelista",
+      "pianista",
+      "crítico/a de arte",
+      "videoartista",
+      "payaso/a",
+      "titiritero/a",
+      "subtitulador/a",
+      "realizador/a",
+      "comisario/a de exposiciones"
+    ]
+  },
+  {
+    "code": "31",
+    "series": "EPA400799",
+    "slug": "tecnica-industrial",
+    "title": "técnica industrial y de laboratorio",
+    "official": "Técnicos de las ciencias y de las ingenierías",
+    "includes": [
+      "Delineantes y dibujantes técnicos",
+      "Técnicos en ciencias físicas y químicas",
+      "Técnicos en construcción",
+      "Técnicos en electricidad",
+      "Técnicos en electrónica (excepto electromedicina)",
+      "Técnicos en electrónica, especialidad en electromedicina",
+      "Técnicos en mecánica",
+      "Técnicos y analistas de laboratorio en química industrial",
+      "Técnicos en metalurgia y minas",
+      "Otros técnicos de las ciencias físicas, químicas, medioambientales y de las ingenierías",
+      "Técnicos en instalaciones de producción de energía",
+      "Técnicos en instalaciones de tratamiento de residuos, de aguas y otros operadores en plantas similares",
+      "Técnicos en control de instalaciones de procesamiento de productos químicos",
+      "Técnicos de refinerías de petróleo y gas natural",
+      "Técnicos en control de procesos de producción de metales",
+      "Técnicos en control de procesos no clasificados bajo otros epígrafes",
+      "Técnicos en ciencias biológicas (excepto en áreas sanitarias)",
+      "Técnicos agropecuarios",
+      "Técnicos forestales y del medio natural",
+      "Jefes y oficiales de máquinas",
+      "Capitanes y oficiales de puente",
+      "Pilotos de aviación y profesionales afines",
+      "Controladores de tráfico aéreo",
+      "Técnicos en seguridad aeronáutica",
+      "Técnicos de control de calidad de las ciencias físicas, químicas y de las ingenierías"
+    ],
+    "words": [
+      "delineante",
+      "técnico/a de laboratorio químico",
+      "piloto",
+      "controlador/a aéreo/a",
+      "técnico/a de calidad",
+      "técnico/a electrónico/a",
+      "técnico/a de mantenimiento industrial"
+    ]
+  },
+  {
+    "code": "32",
+    "series": "EPA400801",
+    "slug": "encargados-de-fabrica-y-obra",
+    "title": "mando de obra y de fábrica",
+    "official": "Supervisores en ingeniería de minas, de industrias manufactureras y de la construcción",
+    "includes": [
+      "Supervisores en ingeniería de minas",
+      "Supervisores de la construcción",
+      "Supervisores de industrias alimenticias y del tabaco",
+      "Supervisores de industrias química y farmacéutica",
+      "Supervisores de industrias de transformación de plásticos, caucho y resinas naturales",
+      "Supervisores de industrias de la madera y pastero papeleras",
+      "Supervisores de la producción en industrias de artes gráficas y en la fabricación de productos de papel",
+      "Supervisores de otras industrias manufactureras"
+    ],
+    "words": [
+      "encargado/a de obra",
+      "jefe/a de obra",
+      "encargado/a de fábrica",
+      "supervisor/a de producción",
+      "capataz"
+    ]
+  },
+  {
+    "code": "33",
+    "series": "EPA400803",
+    "slug": "tecnica-sanitaria",
+    "title": "técnica sanitaria",
+    "official": "Técnicos sanitarios y profesionales de las terapias alternativas",
+    "includes": [
+      "Técnicos en radioterapia",
+      "Técnicos en imagen para el diagnóstico",
+      "Técnicos en anatomía patológica y citología",
+      "Técnicos en laboratorio de diagnóstico clínico",
+      "Técnicos en ortoprótesis",
+      "Técnicos en prótesis dentales",
+      "Técnicos en audioprótesis",
+      "Técnicos superiores en higiene bucodental",
+      "Técnicos superiores en documentación sanitaria",
+      "Técnicos superiores en dietética",
+      "Técnicos en optometría",
+      "Ayudantes fisioterapeutas",
+      "Técnicos en prevención de riesgos laborales y salud ambiental",
+      "Ayudantes de veterinaria",
+      "Técnicos de la sanidad no clasificados bajo otros epígrafes",
+      "Profesionales de la acupuntura, la naturopatía, la homeopatía, la medicina tradicional china y la ayurveda",
+      "Otros profesionales de las terapias alternativas"
+    ],
+    "words": [
+      "técnico/a de radiología",
+      "técnico/a de laboratorio",
+      "higienista dental",
+      "protésico/a dental",
+      "técnico/a de prevención de riesgos",
+      "auxiliar de veterinaria",
+      "naturópata",
+      "acupuntor/a",
+      "audioprotesista"
+    ]
+  },
+  {
+    "code": "34",
+    "series": "EPA400805",
+    "slug": "apoyo-en-finanzas",
+    "title": "apoyo a finanzas",
+    "official": "Profesionales de apoyo en finanzas y matemáticas",
+    "includes": [
+      "Profesionales de apoyo e intermediarios de cambio, bolsa y finanzas",
+      "Comerciales de préstamos y créditos",
+      "Tenedores de libros",
+      "Profesionales de apoyo en servicios estadísticos, matemáticos y afines",
+      "Tasadores"
+    ],
+    "words": [
+      "contable",
+      "tenedor/a de libros",
+      "tasador/a",
+      "bróker",
+      "agente de bolsa",
+      "comercial de préstamos"
+    ]
+  },
+  {
+    "code": "35",
+    "series": "EPA400807",
+    "slug": "comerciales-e-inmobiliaria",
+    "title": "comerciales, seguros e inmobiliarias",
+    "official": "Representantes, agentes comerciales y afines",
+    "includes": [
+      "Agentes y representantes comerciales",
+      "Mediadores y agentes de seguros",
+      "Agentes de compras",
+      "Consignatarios",
+      "Representantes de aduanas",
+      "Organizadores de conferencias y eventos",
+      "Agentes o intermediarios en la contratación de la mano de obra (excepto representantes de espectáculos)",
+      "Agentes y administradores de la propiedad inmobiliaria",
+      "Portavoces y agentes de relaciones públicas",
+      "Representantes artísticos y deportivos y otros agentes de servicios comerciales no clasificados bajo otros epígrafes"
+    ],
+    "words": [
+      "comercial",
+      "representante",
+      "agente inmobiliario/a",
+      "agente de seguros",
+      "comprador/a",
+      "organizador/a de eventos",
+      "mánager",
+      "representante artístico/a",
+      "agente comercial",
+      "gestor/a cultural"
+    ]
+  },
+  {
+    "code": "36",
+    "series": "EPA400809",
+    "slug": "secretariado-y-administracion-publica",
+    "title": "secretariado y administración pública",
+    "official": "Profesionales de apoyo a la gestión administrativa; técnicos de las fuerzas y cuerpos de seguridad",
+    "includes": [
+      "Supervisores de secretaría",
+      "Asistentes jurídico-legales",
+      "Asistentes de dirección y administrativos",
+      "Secretarios de centros médicos o clínicas",
+      "Profesionales de apoyo de la Administración Pública de tributos",
+      "Profesionales de apoyo de la Administración Pública de servicios sociales",
+      "Profesionales de apoyo de la Administración Pública de servicios de expedición de licencias",
+      "Otros profesionales de apoyo de la Administración Pública para tareas de inspección y control y tareas similares",
+      "Técnicos de la policía nacional, autonómica y local",
+      "Suboficiales de la guardia civil"
+    ],
+    "words": [
+      "secretario/a",
+      "asistente de dirección",
+      "asistente virtual",
+      "secretario/a médico/a",
+      "inspector/a de policía",
+      "técnico/a de hacienda",
+      "asistente jurídico/a"
+    ]
+  },
+  {
+    "code": "37",
+    "series": "EPA400811",
+    "slug": "cultura-deporte-e-integracion",
+    "title": "fotografía, deporte, alta cocina y animación social",
+    "official": "Profesionales de apoyo de servicios jurídicos, sociales, culturales, deportivos y afines",
+    "includes": [
+      "Profesionales de apoyo de servicios jurídicos y servicios similares",
+      "Detectives privados",
+      "Profesionales de apoyo al trabajo y a la educación social",
+      "Promotores de igualdad de oportunidades entre mujeres y hombres",
+      "Animadores comunitarios",
+      "Auxiliares laicos de las religiones",
+      "Atletas y deportistas",
+      "Entrenadores y árbitros de actividades deportivas",
+      "Instructores de actividades deportivas",
+      "Monitores de actividades recreativas y de entretenimiento",
+      "Fotógrafos",
+      "Diseñadores y decoradores de interior",
+      "Técnicos en galerías de arte, museos y bibliotecas",
+      "Chefs",
+      "Otros técnicos y profesionales de apoyo de actividades culturales y artísticas"
+    ],
+    "words": [
+      "fotógrafo/a",
+      "entrenador/a",
+      "deportista",
+      "monitor/a",
+      "monitor/a de tiempo libre",
+      "interiorista",
+      "decorador/a",
+      "chef",
+      "animador/a sociocultural",
+      "detective",
+      "integrador/a social",
+      "árbitro/a",
+      "futbolista",
+      "entrenador/a personal",
+      "tatuador/a",
+      "técnico/a de museo",
+      "regidor/a",
+      "escenógrafo/a",
+      "técnico/a de iluminación",
+      "figurinista",
+      "técnico/a de luces",
+      "montador/a de exposiciones",
+      "fotoperiodista"
+    ]
+  },
+  {
+    "code": "38",
+    "series": "EPA400813",
+    "slug": "programacion-y-tecnica-informatica",
+    "title": "programación y técnica informática y audiovisual",
+    "official": "Técnicos de las tecnologías de la información y las comunicaciones (TIC)",
+    "includes": [
+      "Técnicos en operaciones de sistemas informáticos",
+      "Técnicos en asistencia al usuario de tecnologías de la información",
+      "Técnicos en redes",
+      "Técnicos de la Web",
+      "Programadores informáticos",
+      "Técnicos de grabación audiovisual",
+      "Técnicos de radiodifusión",
+      "Técnicos de ingeniería de las telecomunicaciones"
+    ],
+    "words": [
+      "programador/a",
+      "informático/a",
+      "técnico/a informático/a",
+      "técnico/a de sonido",
+      "cámara",
+      "operador/a de cámara",
+      "editor/a de vídeo",
+      "montador/a de vídeo",
+      "webmaster",
+      "soporte técnico",
+      "técnico/a de redes",
+      "técnico/a audiovisual"
+    ]
+  },
+  {
+    "code": "41",
+    "series": "EPA400819",
+    "slug": "contabilidad-y-logistica",
+    "title": "oficinas de contabilidad y logística",
+    "official": "Empleados en servicios contables, financieros, y de servicios de apoyo a la producción y al transporte",
+    "includes": [
+      "Empleados de contabilidad",
+      "Empleados de control de personal y nóminas",
+      "Empleados de oficina de servicios estadísticos, financieros y bancarios",
+      "Empleados de control de abastecimientos e inventario",
+      "Empleados de oficina de servicios de apoyo a la producción",
+      "Empleados de logística y transporte de pasajeros y mercancías"
+    ],
+    "words": [
+      "auxiliar contable",
+      "administrativo/a contable",
+      "técnico/a de nóminas",
+      "empleado/a de logística",
+      "administrativo/a de logística",
+      "empleado/a de banca"
+    ]
+  },
+  {
+    "code": "42",
+    "series": "EPA400821",
+    "slug": "correos-y-bibliotecas",
+    "title": "correos y bibliotecas",
+    "official": "Empleados de bibliotecas, servicios de correos y afines",
+    "includes": [
+      "Empleados de bibliotecas y archivos",
+      "Empleados de servicios de correos (excepto empleados de mostrador)",
+      "Codificadores y correctores de imprenta",
+      "Empleados de servicio de personal"
+    ],
+    "words": [
+      "cartero/a",
+      "auxiliar de biblioteca",
+      "corrector/a de imprenta",
+      "mensajero/a"
+    ]
+  },
+  {
+    "code": "43",
+    "series": "EPA400823",
+    "slug": "administrativos",
+    "title": "oficinas sin atención al público",
+    "official": "Otros empleados administrativos sin tareas de atención al público",
+    "includes": [
+      "Grabadores de datos",
+      "Empleados administrativos sin tareas de atención al público no clasificados bajo otros epígrafes"
+    ],
+    "words": [
+      "grabador/a de datos",
+      "oficinista",
+      "mecanógrafo/a",
+      "administrativo/a",
+      "auxiliar administrativo/a"
+    ]
+  },
+  {
+    "code": "44",
+    "series": "EPA400827",
+    "slug": "recepcion-telefono-y-ventanilla",
+    "title": "recepción, teléfono y ventanilla",
+    "official": "Empleados de agencias de viajes, recepcionistas y telefonistas; empleados de ventanilla y afines (excepto taquilleros)",
+    "includes": [
+      "Empleados de información al usuario",
+      "Recepcionistas (excepto de hoteles)",
+      "Empleados de agencias de viajes",
+      "Recepcionistas de hoteles",
+      "Telefonistas",
+      "Teleoperadores",
+      "Agentes de encuestas",
+      "Cajeros de bancos y afines",
+      "Empleados de venta de apuestas",
+      "Empleados de sala de juegos y afines",
+      "Empleados de casas de empeño y de préstamos",
+      "Cobradores de facturas, deudas y empleados afines",
+      "Empleados de mostrador de correos"
+    ],
+    "words": [
+      "recepcionista",
+      "teleoperador/a",
+      "telefonista",
+      "agente de viajes",
+      "cajero/a de banco",
+      "encuestador/a",
+      "atención al cliente",
+      "crupier"
+    ]
+  },
+  {
+    "code": "45",
+    "series": "EPA400829",
+    "slug": "administrativos-de-cara-al-publico",
+    "title": "oficinas con atención al público",
+    "official": "Empleados administrativos con tareas de atención al público no clasificados bajo otros epígrafes",
+    "includes": [
+      "Empleados administrativos con tareas de atención al público no clasificados bajo otros epígrafes"
+    ],
+    "words": [
+      "administrativo/a",
+      "auxiliar administrativo/a",
+      "administrativo/a de atención al público"
+    ]
+  },
+  {
+    "code": "50",
+    "series": "EPA400835",
+    "slug": "bares-propios",
+    "title": "bares y restaurantes propios",
+    "official": "Camareros y cocineros propietarios",
+    "includes": [
+      "Camareros y cocineros propietarios"
+    ],
+    "words": [
+      "dueño/a de un bar",
+      "dueño/a de un restaurante",
+      "hostelero/a",
+      "tabernero/a"
+    ]
+  },
+  {
+    "code": "51",
+    "series": "EPA400837",
+    "slug": "hosteleria",
+    "title": "cocina y sala",
+    "official": "Trabajadores asalariados de los servicios de restauración",
+    "includes": [
+      "Cocineros asalariados",
+      "Camareros asalariados"
+    ],
+    "words": [
+      "camarero/a",
+      "cocinero/a",
+      "barista",
+      "barman",
+      "sumiller",
+      "sommelier",
+      "jefe/a de sala",
+      "repostero/a",
+      "pastelero/a"
+    ]
+  },
+  {
+    "code": "52",
+    "series": "EPA400839",
+    "slug": "dependientes",
+    "title": "atención en tiendas",
+    "official": "Dependientes en tiendas y almacenes",
+    "includes": [
+      "Jefes de sección de tiendas y almacenes",
+      "Vendedores en tiendas y almacenes"
+    ],
+    "words": [
+      "dependiente/dependienta",
+      "vendedor/a",
+      "vendedor/a de tienda",
+      "librero/a",
+      "jefe/a de sección",
+      "florista"
+    ]
+  },
+  {
+    "code": "53",
+    "series": "EPA400841",
+    "slug": "tiendas-propias",
+    "title": "tiendas propias",
+    "official": "Comerciantes propietarios de tiendas",
+    "includes": [
+      "Comerciantes propietarios de tiendas"
+    ],
+    "words": [
+      "tendero/a",
+      "comerciante",
+      "dueño/a de una tienda",
+      "autónomo/a con tienda",
+      "librero/a",
+      "florista"
+    ]
+  },
+  {
+    "code": "54",
+    "series": "EPA400843",
+    "slug": "otras-ventas",
+    "title": "venta fuera de la tienda",
+    "official": "Vendedores (excepto en tiendas y almacenes)",
+    "includes": [
+      "Vendedores en quioscos",
+      "Vendedores en mercados ocasionales y mercadillos",
+      "Operadores de telemarketing",
+      "Expendedores de gasolineras",
+      "Vendedores a domicilio",
+      "Promotores de venta",
+      "Modelos de moda, arte y publicidad",
+      "Vendedores no clasificados bajo otros epígrafes"
+    ],
+    "words": [
+      "televendedor/a",
+      "teleoperador/a de ventas",
+      "gasolinero/a",
+      "modelo",
+      "promotor/a de ventas",
+      "vendedor/a a domicilio",
+      "feriante",
+      "quiosquero/a",
+      "vendedor/a ambulante"
+    ]
+  },
+  {
+    "code": "55",
+    "series": "EPA400305",
+    "slug": "cajeros",
+    "title": "cajas y taquillas",
+    "official": "Cajeros y taquilleros (excepto bancos)",
+    "includes": [
+      "Cajeros y taquilleros (excepto bancos)"
+    ],
+    "words": [
+      "cajero/a",
+      "taquillero/a",
+      "cajero/a de supermercado"
+    ]
+  },
+  {
+    "code": "56",
+    "series": "EPA400309",
+    "slug": "auxiliares-de-salud",
+    "title": "cuidados en hospitales y farmacias",
+    "official": "Trabajadores de los cuidados a las personas en servicios de salud",
+    "includes": [
+      "Auxiliares de enfermería hospitalaria",
+      "Auxiliares de enfermería de atención primaria",
+      "Técnicos auxiliares de farmacia",
+      "Técnicos de emergencias sanitarias",
+      "Trabajadores de los cuidados a las personas en servicios de salud no clasificados bajo otros epígrafes"
+    ],
+    "words": [
+      "auxiliar de enfermería",
+      "celador/a",
+      "técnico/a de farmacia",
+      "técnico/a de ambulancia",
+      "tcae"
+    ]
+  },
+  {
+    "code": "57",
+    "series": "EPA400311",
+    "slug": "cuidados",
+    "title": "cuidado de personas",
+    "official": "Otros trabajadores de los cuidados a las personas",
+    "includes": [
+      "Trabajadores de los cuidados personales a domicilio",
+      "Cuidadores de niños en guarderías y centros educativos",
+      "Cuidadores de niños en domicilios"
+    ],
+    "words": [
+      "cuidador/a",
+      "canguro",
+      "niñero/a",
+      "auxiliar de ayuda a domicilio",
+      "cuidador/a de ancianos",
+      "monitor/a de comedor"
+    ]
+  },
+  {
+    "code": "58",
+    "series": "EPA400313",
+    "slug": "servicios-personales",
+    "title": "peluquería, estética y otros servicios",
+    "official": "Trabajadores de los servicios personales",
+    "includes": [
+      "Peluqueros",
+      "Especialistas en tratamientos de estética, bienestar y afines",
+      "Auxiliares de vuelo y camareros de avión, barco y tren",
+      "Revisores y cobradores de transporte terrestre",
+      "Acompañantes turísticos",
+      "Azafatos de tierra",
+      "Guías de turismo",
+      "Supervisores de mantenimiento y limpieza en oficinas, hoteles y otros establecimientos",
+      "Mayordomos del servicio doméstico",
+      "Conserjes de edificios",
+      "Trabajadores propietarios de pequeños alojamientos",
+      "Asistentes personales o personas de compañía",
+      "Empleados de pompas fúnebres y embalsamadores",
+      "Cuidadores de animales y adiestradores",
+      "Instructores de autoescuela",
+      "Astrólogos, adivinadores y afines",
+      "Trabajadores de servicios personales no clasificados bajo otros epígrafes"
+    ],
+    "words": [
+      "peluquero/a",
+      "esteticista",
+      "barbero/a",
+      "azafato/a",
+      "guía turístico/a",
+      "conserje",
+      "portero/a",
+      "masajista",
+      "gobernanta",
+      "profesor/a de autoescuela",
+      "adiestrador/a",
+      "astrólogo/a",
+      "auxiliar de vuelo",
+      "maquillador/a",
+      "tarotista",
+      "estilista",
+      "bedel"
+    ]
+  },
+  {
+    "code": "59",
+    "series": "EPA400317",
+    "slug": "seguridad",
+    "title": "protección y seguridad",
+    "official": "Trabajadores de los servicios de protección y seguridad",
+    "includes": [
+      "Guardias civiles",
+      "Policías nacionales",
+      "Policías autonómicos",
+      "Policías locales",
+      "Bomberos (excepto forestales)",
+      "Bomberos forestales",
+      "Vigilantes de seguridad y similares habilitados para ir armados",
+      "Auxiliares de vigilante de seguridad y similares no habilitados para ir armados",
+      "Vigilantes de prisiones",
+      "Bañistas-socorristas",
+      "Agentes forestales y medioambientales",
+      "Trabajadores de los servicios de protección y seguridad no clasificados bajo otros epígrafes"
+    ],
+    "words": [
+      "policía",
+      "bombero/a",
+      "vigilante",
+      "vigilante de seguridad",
+      "guardia civil",
+      "socorrista",
+      "agente forestal",
+      "vigilante de sala"
+    ]
+  },
+  {
+    "code": "61",
+    "series": "EPA400323",
+    "slug": "agricultura",
+    "title": "agricultura",
+    "official": "Trabajadores cualificados en actividades agrícolas",
+    "includes": [
+      "Trabajadores cualificados en actividades agrícolas (excepto en huertas, invernaderos, viveros y jardines)",
+      "Trabajadores cualificados en huertas, invernaderos, viveros y jardines"
+    ],
+    "words": [
+      "agricultor/a",
+      "jardinero/a",
+      "viticultor/a",
+      "campesino/a",
+      "payés/payesa",
+      "horticultor/a"
+    ]
+  },
+  {
+    "code": "62",
+    "series": "EPA400325",
+    "slug": "ganaderia",
+    "title": "ganadería",
+    "official": "Trabajadores cualificados en actividades ganaderas, (incluidas avícolas, apícolas y similares)",
+    "includes": [
+      "Trabajadores cualificados en actividades ganaderas de vacuno",
+      "Trabajadores cualificados en actividades ganaderas de ovino y caprino",
+      "Trabajadores cualificados en actividades ganaderas de porcino",
+      "Trabajadores cualificados en apicultura y sericicultura",
+      "Trabajadores cualificados en la avicultura y la cunicultura",
+      "Trabajadores cualificados en actividades ganaderas no clasificados bajo otros epígrafes"
+    ],
+    "words": [
+      "ganadero/a",
+      "pastor/a",
+      "apicultor/a",
+      "granjero/a"
+    ]
+  },
+  {
+    "code": "63",
+    "series": "EPA400327",
+    "slug": "agropecuaria-mixta",
+    "title": "granjas mixtas",
+    "official": "Trabajadores cualificados en actividades agropecuarias mixtas",
+    "includes": [
+      "Trabajadores cualificados en actividades agropecuarias mixtas"
+    ],
+    "words": [
+      "agricultor/a y ganadero/a"
+    ]
+  },
+  {
+    "code": "64",
+    "series": "EPA400329",
+    "slug": "pesca-y-monte",
+    "title": "pesca y monte",
+    "official": "Trabajadores cualificados en actividades forestales, pesqueras y cinegéticas",
+    "includes": [
+      "Trabajadores cualificados en actividades forestales y del medio natural",
+      "Trabajadores cualificados en la acuicultura",
+      "Pescadores de aguas costeras y aguas dulces",
+      "Pescadores de altura",
+      "Trabajadores cualificados en actividades cinegéticas"
+    ],
+    "words": [
+      "pescador/a",
+      "cazador/a",
+      "trabajador/a forestal"
+    ]
+  },
+  {
+    "code": "71",
+    "series": "EPA400335",
+    "slug": "construccion",
+    "title": "obra y carpintería",
+    "official": "Trabajadores en obras estructurales de construcción y afines",
+    "includes": [
+      "Encofradores y operarios de puesta en obra de hormigón",
+      "Montadores de prefabricados estructurales (sólo hormigón)",
+      "Albañiles",
+      "Canteros, tronzadores, labrantes y grabadores de piedras",
+      "Carpinteros (excepto ebanistas)",
+      "Instaladores de cerramientos metálicos y carpinteros metálicos (excepto montadores de estructuras metálicas)",
+      "Mantenedores de edificios",
+      "Instaladores de fachadas técnicas",
+      "Instaladores de sistemas de impermeabilización en edificios",
+      "Otros trabajadores de las obras estructurales de construcción no clasificados bajo otros epígrafes"
+    ],
+    "words": [
+      "albañil",
+      "carpintero/a",
+      "obrero/a",
+      "paleta",
+      "encofrador/a",
+      "cantero/a",
+      "mantenimiento de edificios"
+    ]
+  },
+  {
+    "code": "72",
+    "series": "EPA400337",
+    "slug": "acabados-e-instalaciones",
+    "title": "fontanería, pintura e instalaciones",
+    "official": "Trabajadores de acabado de construcciones e instalaciones (excepto electricistas), pintores y afines",
+    "includes": [
+      "Escayolistas",
+      "Aplicadores de revestimientos de pasta y mortero",
+      "Fontaneros",
+      "Montadores-instaladores de gas en edificios",
+      "Instaladores de conductos en obra pública",
+      "Pintores y empapeladores",
+      "Pintores en las industrias manufactureras",
+      "Soladores, colocadores de parquet y afines",
+      "Mecánicos-instaladores de refrigeración y climatización",
+      "Montadores de cubiertas",
+      "Instaladores de material aislante térmico y de insonorización",
+      "Cristaleros",
+      "Montadores-instaladores de placas de energía solar",
+      "Personal de limpieza de fachadas de edificios y chimeneas"
+    ],
+    "words": [
+      "fontanero/a",
+      "pintor/a",
+      "lampista",
+      "instalador/a de placas solares",
+      "yesero/a",
+      "cristalero/a",
+      "técnico/a de aire acondicionado",
+      "parquetista"
+    ]
+  },
+  {
+    "code": "73",
+    "series": "EPA400341",
+    "slug": "metal",
+    "title": "metal y soldadura",
+    "official": "Soldadores, chapistas, montadores de estructuras metálicas, herreros, elaboradores de herramientas y afines",
+    "includes": [
+      "Moldeadores y macheros",
+      "Soldadores y oxicortadores",
+      "Chapistas y caldereros",
+      "Montadores de estructuras metálicas",
+      "Montadores de estructuras cableadas y empalmadores de cables",
+      "Herreros y forjadores",
+      "Trabajadores de la fabricación de herramientas, mecánico-ajustadores, modelistas, matriceros y afines",
+      "Ajustadores y operadores de máquinas-herramienta",
+      "Pulidores de metales y afiladores de herramientas"
+    ],
+    "words": [
+      "soldador/a",
+      "herrero/a",
+      "chapista",
+      "cerrajero/a",
+      "tornero/a",
+      "calderero/a"
+    ]
+  },
+  {
+    "code": "74",
+    "series": "EPA400343",
+    "slug": "mecanica",
+    "title": "mecánica",
+    "official": "Mecánicos y ajustadores de maquinaria",
+    "includes": [
+      "Mecánicos y ajustadores de vehículos de motor",
+      "Mecánicos y ajustadores de motores de avión",
+      "Mecánicos y ajustadores de maquinaria agrícola e industrial",
+      "Mecánicos y ajustadores de maquinaria naval y ferroviaria",
+      "Reparadores de bicicletas y afines"
+    ],
+    "words": [
+      "mecánico/a",
+      "mecánico/a de coches",
+      "mecánico/a de bicicletas",
+      "mecánico/a de aviones"
+    ]
+  },
+  {
+    "code": "75",
+    "series": "EPA400345",
+    "slug": "electricidad",
+    "title": "electricidad",
+    "official": "Trabajadores especializados en electricidad y electrotecnología",
+    "includes": [
+      "Electricistas de la construcción y afines",
+      "Mecánicos y reparadores de equipos eléctricos",
+      "Instaladores y reparadores de líneas eléctricas",
+      "Mecánicos y reparadores de equipos electrónicos",
+      "Instaladores y reparadores en electromedicina",
+      "Instaladores y reparadores en tecnologías de la información y las comunicaciones"
+    ],
+    "words": [
+      "electricista",
+      "instalador/a de fibra",
+      "técnico/a de ascensores",
+      "reparador/a de móviles"
+    ]
+  },
+  {
+    "code": "76",
+    "series": "EPA400347",
+    "slug": "artesania-y-artes-graficas",
+    "title": "artesanía y artes gráficas",
+    "official": "Mecánicos de precisión en metales, ceramistas, vidrieros, artesanos y trabajadores de artes gráficas",
+    "includes": [
+      "Relojeros y mecánicos de instrumentos de precisión",
+      "Lutieres y similares; afinadores de instrumentos musicales",
+      "Joyeros, orfebres y plateros",
+      "Trabajadores de la cerámica, alfareros y afines",
+      "Sopladores, modeladores, laminadores, cortadores y pulidores de vidrio",
+      "Rotulistas, grabadores de vidrio, pintores decorativos de artículos diversos",
+      "Artesanos en madera y materiales similares; cesteros, bruceros y trabajadores afines",
+      "Artesanos en tejidos, cueros y materiales similares, preparadores de fibra y tejedores con telares artesanos o de tejidos de punto y afines",
+      "Artesanos no clasificados bajo otros epígrafes",
+      "Trabajadores de procesos de preimpresión",
+      "Trabajadores de procesos de impresión",
+      "Trabajadores de procesos de encuadernación"
+    ],
+    "words": [
+      "artesano/a",
+      "ceramista",
+      "joyero/a",
+      "impresor/a",
+      "encuadernador/a",
+      "lutier",
+      "relojero/a",
+      "serigrafista",
+      "rotulista",
+      "alfarero/a",
+      "vidriero/a",
+      "grabador/a"
+    ]
+  },
+  {
+    "code": "77",
+    "series": "EPA400349",
+    "slug": "alimentacion",
+    "title": "panaderías, carnicerías, bodegas y conservas",
+    "official": "Trabajadores de la industria de la alimentación, bebidas y tabaco",
+    "includes": [
+      "Matarifes y trabajadores de las industrias cárnicas",
+      "Trabajadores de las industrias del pescado",
+      "Panaderos, pasteleros y confiteros",
+      "Trabajadores del tratamiento de la leche y elaboración de productos lácteos (incluidos helados)",
+      "Trabajadores conserveros de frutas y hortalizas y trabajadores de la elaboración de bebidas no alcohólicas",
+      "Trabajadores de la elaboración de bebidas alcohólicas distintas del vino",
+      "Trabajadores de la elaboración del vino",
+      "Preparadores y elaboradores del tabaco y sus productos",
+      "Catadores y clasificadores de alimentos y bebidas"
+    ],
+    "words": [
+      "panadero/a",
+      "pastelero/a",
+      "carnicero/a",
+      "pescadero/a",
+      "charcutero/a",
+      "quesero/a",
+      "bodeguero/a"
+    ]
+  },
+  {
+    "code": "78",
+    "series": "EPA400351",
+    "slug": "madera-textil-y-otros",
+    "title": "madera, costura y otros oficios",
+    "official": "Trabajadores de la madera, textil, confección, piel, cuero, calzado y otros operarios en oficios",
+    "includes": [
+      "Trabajadores del tratamiento de la madera",
+      "Ajustadores y operadores de máquinas para trabajar la madera",
+      "Ebanistas y trabajadores afines",
+      "Sastres, modistos, peleteros y sombrereros",
+      "Patronistas para productos en textil y piel",
+      "Cortadores de tejidos, cuero, piel y otros materiales",
+      "Costureros a mano, bordadores y afines",
+      "Tapiceros, colchoneros y afines",
+      "Curtidores y preparadores de pieles",
+      "Zapateros y afines",
+      "Buceadores",
+      "Pegadores",
+      "Clasificadores y probadores de productos (excepto alimentos, bebidas y tabaco)",
+      "Fumigadores y otros controladores de plagas y malas hierbas",
+      "Oficiales, operarios y artesanos de otros oficios no clasificados bajo otros epígrafes"
+    ],
+    "words": [
+      "ebanista",
+      "sastre/sastra",
+      "modisto/a",
+      "costurero/a",
+      "tapicero/a",
+      "zapatero/a",
+      "patronista",
+      "buzo",
+      "fumigador/a",
+      "sombrerero/a"
+    ]
+  },
+  {
+    "code": "81",
+    "series": "EPA400357",
+    "slug": "maquinas-de-fabrica",
+    "title": "máquinas de fábrica",
+    "official": "Operadores de instalaciones y maquinaria fijas",
+    "includes": [
+      "Mineros y otros operadores en instalaciones mineras",
+      "Operadores en instalaciones para la preparación de minerales y rocas",
+      "Sondistas y trabajadores afines",
+      "Operadores de maquinaria para fabricar productos derivados de minerales no metálicos",
+      "Operadores en instalaciones para la obtención y transformación de metales",
+      "Operadores de máquinas pulidoras, galvanizadoras y recubridoras de metales",
+      "Operadores en plantas industriales químicas",
+      "Operadores de máquinas para fabricar productos farmacéuticos, cosméticos y afines",
+      "Operadores de laboratorios fotográficos y afines",
+      "Operadores de máquinas para fabricar productos de caucho y derivados de resinas naturales",
+      "Operadores de máquinas para fabricar productos de material plástico",
+      "Operadores de máquinas para fabricar productos de papel y cartón",
+      "Operadores de serrerías, de máquinas de fabricación de tableros y de instalaciones afines para el tratamiento de la madera y el corcho",
+      "Operadores en instalaciones para la preparación de pasta de papel y fabricación de papel",
+      "Operadores de máquinas para preparar fibras, hilar y devanar",
+      "Operadores de telares y otras máquinas tejedoras",
+      "Operadores de máquinas de coser y bordar",
+      "Operadores de máquinas de blanquear, teñir, estampar y acabar textiles",
+      "Operadores de máquinas para tratar pieles y cuero",
+      "Operadores de máquinas para la fabricación del calzado, marroquinería y guantería de piel",
+      "Operadores de máquinas para fabricar productos textiles no clasificados bajo otros epígrafes",
+      "Operadores de máquinas para elaborar productos alimenticios, bebidas y tabaco",
+      "Operadores de máquinas de lavandería y tintorería",
+      "Operadores de hornos e instalaciones de vidriería y cerámica",
+      "Operadores de calderas y máquinas de vapor",
+      "Operadores de máquinas de embalaje, embotellamiento y etiquetado",
+      "Operadores de instalaciones y maquinaria fijas no clasificados bajo otros epígrafes"
+    ],
+    "words": [
+      "operario/a de fábrica",
+      "operador/a de máquina",
+      "minero/a",
+      "trabajador/a de lavandería",
+      "operario/a de producción"
+    ]
+  },
+  {
+    "code": "82",
+    "series": "EPA400359",
+    "slug": "montaje-en-fabrica",
+    "title": "montaje en fábrica",
+    "official": "Montadores y ensambladores en fábricas",
+    "includes": [
+      "Ensambladores de maquinaria mecánica",
+      "Ensambladores de equipos eléctricos y electrónicos",
+      "Montadores y ensambladores no clasificados en otros epígrafes"
+    ],
+    "words": [
+      "montador/a",
+      "ensamblador/a",
+      "montador/a de muebles en fábrica"
+    ]
+  },
+  {
+    "code": "83",
+    "series": "EPA400363",
+    "slug": "maquinaria-trenes-y-barcos",
+    "title": "maquinaria, trenes y barcos",
+    "official": "Maquinistas de locomotoras, operadores de maquinaria agrícola y de equipos pesados móviles, y marineros",
+    "includes": [
+      "Maquinistas de locomotoras",
+      "Agentes de maniobras ferroviarias",
+      "Operadores de maquinaria agrícola móvil",
+      "Operadores de maquinaria forestal móvil",
+      "Operadores de maquinaria de movimientos de tierras y equipos similares",
+      "Operadores de grúas, montacargas y de maquinaria similar de movimiento de materiales",
+      "Operadores de carretillas elevadoras",
+      "Marineros de puente, marineros de máquinas y afines"
+    ],
+    "words": [
+      "maquinista",
+      "maquinista de tren",
+      "carretillero/a",
+      "gruista",
+      "tractorista",
+      "marinero/a",
+      "operador/a de excavadora"
+    ]
+  },
+  {
+    "code": "84",
+    "series": "EPA400365",
+    "slug": "conductores",
+    "title": "transporte por carretera",
+    "official": "Conductores de vehículos para el transporte urbano o por carretera",
+    "includes": [
+      "Conductores propietarios de automóviles, taxis y furgonetas",
+      "Conductores asalariados de automóviles, taxis y furgonetas",
+      "Conductores de autobuses y tranvías",
+      "Conductores propietarios de camiones",
+      "Conductores asalariados de camiones",
+      "Conductores de motocicletas y ciclomotores"
+    ],
+    "words": [
+      "conductor/a",
+      "camionero/a",
+      "taxista",
+      "conductor/a de autobús",
+      "repartidor/a con furgoneta",
+      "chófer",
+      "rider",
+      "repartidor/a",
+      "vtc",
+      "transportista",
+      "repartidor/a en moto"
+    ]
+  },
+  {
+    "code": "91",
+    "series": "EPA400371",
+    "slug": "empleo-domestico",
+    "title": "trabajo doméstico",
+    "official": "Empleados domésticos",
+    "includes": [
+      "Empleados domésticos"
+    ],
+    "words": [
+      "empleado/a de hogar",
+      "empleado/a doméstico/a",
+      "asistenta",
+      "interna"
+    ]
+  },
+  {
+    "code": "92",
+    "series": "EPA400373",
+    "slug": "limpieza",
+    "title": "limpieza",
+    "official": "Otro personal de limpieza",
+    "includes": [
+      "Personal de limpieza de oficinas, hoteles y otros establecimientos similares",
+      "Limpiadores en seco a mano y afines",
+      "Limpiadores de vehículos",
+      "Limpiadores de ventanas",
+      "Otro personal de limpieza"
+    ],
+    "words": [
+      "limpiador/a",
+      "camarera de pisos",
+      "kelly",
+      "personal de limpieza",
+      "limpiacristales"
+    ]
+  },
+  {
+    "code": "93",
+    "series": "EPA400375",
+    "slug": "ayudantes-de-cocina",
+    "title": "ayuda de cocina y comida rápida",
+    "official": "Ayudantes de preparación de alimentos",
+    "includes": [
+      "Ayudantes de cocina",
+      "Preparadores de comidas rápidas"
+    ],
+    "words": [
+      "ayudante de cocina",
+      "pinche",
+      "friegaplatos",
+      "trabajador/a de comida rápida"
+    ]
+  },
+  {
+    "code": "94",
+    "series": "EPA400377",
+    "slug": "calle-y-recogida",
+    "title": "recogida de residuos y trabajos de calle",
+    "official": "Recogedores de residuos urbanos, vendedores callejeros y otras ocupaciones elementales en servicios",
+    "includes": [
+      "Vendedores callejeros",
+      "Repartidores de publicidad, limpiabotas y otros trabajadores de oficios callejeros",
+      "Ordenanzas",
+      "Mozos de equipaje y afines",
+      "Repartidores, recadistas y mensajeros a pie",
+      "Lectores de contadores y recaudadores de máquinas recreativas y expendedoras",
+      "Recogedores de residuos",
+      "Clasificadores de desechos, operarios de punto limpio y recogedores de chatarra",
+      "Barrenderos y afines",
+      "Otras ocupaciones elementales"
+    ],
+    "words": [
+      "basurero/a",
+      "barrendero/a",
+      "ordenanza",
+      "rider",
+      "repartidor/a en bicicleta"
+    ],
+    "text": "En noviembre de 2021 el INE empezó a apuntar aquí a quien reparte en bicicleta o en patinete. Parte de la diferencia puede venir de ese cambio, y no de que haya más gente."
+  },
+  {
+    "code": "95",
+    "series": "EPA400381",
+    "slug": "peones-del-campo",
+    "title": "peonaje del campo",
+    "official": "Peones agrarios, forestales y de la pesca",
+    "includes": [
+      "Peones agrícolas (excepto en huertas, invernaderos, viveros y jardines)",
+      "Peones agrícolas en huertas, invernaderos, viveros y jardines",
+      "Peones ganaderos",
+      "Peones agropecuarios",
+      "Peones de la pesca",
+      "Peones de la acuicultura",
+      "Peones forestales y de la caza"
+    ],
+    "words": [
+      "jornalero/a",
+      "temporero/a",
+      "peón agrícola",
+      "vendimiador/a",
+      "leñador/a"
+    ]
+  },
+  {
+    "code": "96",
+    "series": "EPA400383",
+    "slug": "peones-de-obra",
+    "title": "peonaje de la obra",
+    "official": "Peones de la construcción y de la minería",
+    "includes": [
+      "Peones de obras públicas",
+      "Peones de la construcción de edificios",
+      "Peones de la minería, canteras y otras industrias extractivas"
+    ],
+    "words": [
+      "peón",
+      "peón de obra",
+      "peón de albañil"
+    ]
+  },
+  {
+    "code": "97",
+    "series": "EPA400385",
+    "slug": "peones-de-fabrica",
+    "title": "peonaje de la fábrica",
+    "official": "Peones de las industrias manufactureras",
+    "includes": [
+      "Peones de las industrias manufactureras"
+    ],
+    "words": [
+      "peón de fábrica",
+      "peón industrial",
+      "empaquetador/a"
+    ]
+  },
+  {
+    "code": "98",
+    "series": "EPA400387",
+    "slug": "carga-y-reposicion",
+    "title": "carga, descarga y reposición",
+    "official": "Peones del transporte, descargadores y reponedores",
+    "includes": [
+      "Peones del transporte de mercancías y descargadores",
+      "Conductores de vehículos de tracción animal para el transporte de personas y similares",
+      "Reponedores"
+    ],
+    "words": [
+      "reponedor/a",
+      "mozo/a de almacén",
+      "descargador/a",
+      "estibador/a",
+      "preparador/a de pedidos",
+      "técnico/a de mudanzas"
+    ]
+  }
+]
